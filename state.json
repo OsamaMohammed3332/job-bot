@@ -1,6 +1,5 @@
 {
  "seen": {
-  "li:4483557722": 1795013161,
   "li:4492049103": 1795016823,
   "arb:senior-fullstack-developer-angular-kotlin-spring-boot-aws-stuttgart-368767": 1795019293,
   "li:4491315399": 1795023188,
@@ -151,7 +150,7 @@
  },
  "update_offset": 258956292,
  "profile_hash": "f499afa446ee37e3",
- "last_run_at": 1796222745.8880873,
+ "last_run_at": 1796222924.590635,
  "last_delivery_at": 1796221115.4472635,
  "last_quiet_warning_at": 1796197395.387176
 }
