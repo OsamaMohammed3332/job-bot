@@ -84,7 +84,8 @@
   "arb:remote-ios-developer-hilversum-257196": 1796316380,
   "li:4497185965": 1796316738,
   "arb:remote-senior-android-engineer-amsterdam-367410": 1796338153,
-  "arb:senior-odoo-erp-functional-consultant-berlin-25721": 1796399351
+  "arb:senior-odoo-erp-functional-consultant-berlin-25721": 1796399351,
+  "li:4498901149": 1796471888
  },
  "subscribers": {
   "1062447178": {
@@ -144,7 +145,7 @@
  },
  "update_offset": 258956292,
  "profile_hash": "f499afa446ee37e3",
- "last_run_at": 1796471706.622383,
- "last_delivery_at": 1796399351.6051202,
+ "last_run_at": 1796471888.9610531,
+ "last_delivery_at": 1796471888.9610531,
  "last_quiet_warning_at": 1796442668.275393
 }
