@@ -84,7 +84,8 @@
   "arb:senior-odoo-erp-functional-consultant-berlin-25721": 1796399351,
   "li:4498901149": 1796471888,
   "li:4498892938": 1796472777,
-  "li:4496197114": 1796529327
+  "li:4496197114": 1796529327,
+  "li:4496197383": 1796543899
  },
  "subscribers": {
   "1062447178": {
@@ -144,7 +145,7 @@
  },
  "update_offset": 258956292,
  "profile_hash": "f499afa446ee37e3",
- "last_run_at": 1796543706.267585,
- "last_delivery_at": 1796529327.3336446,
+ "last_run_at": 1796543899.8885293,
+ "last_delivery_at": 1796543899.8885293,
  "last_quiet_warning_at": 1796515992.5193791
 }
