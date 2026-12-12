@@ -72,7 +72,8 @@
   "li:4498745857": 1796916488,
   "arb:remote-1251-android-developer-for-navigation-app-germany-157937": 1796921369,
   "li:4483065692": 1796982728,
-  "li:4483061948": 1797067879
+  "li:4483061948": 1797067879,
+  "li:4483481754": 1797070033
  },
  "subscribers": {
   "1062447178": {
@@ -132,7 +133,7 @@
  },
  "update_offset": 258956292,
  "profile_hash": "f499afa446ee37e3",
- "last_run_at": 1797069851.8572886,
- "last_delivery_at": 1797067879.996841,
+ "last_run_at": 1797070033.6860845,
+ "last_delivery_at": 1797070033.6860845,
  "last_quiet_warning_at": 1797026099.9192443
 }
