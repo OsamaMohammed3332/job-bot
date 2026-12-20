@@ -76,7 +76,8 @@
   "arb:remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032": 1797666653,
   "arb:remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375": 1797666654,
   "li:4502593564": 1797699102,
-  "li:4504510145": 1797753834
+  "li:4504510145": 1797753834,
+  "li:4504515105": 1797762486
  },
  "subscribers": {
   "1062447178": {
@@ -136,7 +137,7 @@
  },
  "update_offset": 258956292,
  "profile_hash": "f499afa446ee37e3",
- "last_run_at": 1797762297.1154723,
- "last_delivery_at": 1797753834.114066,
+ "last_run_at": 1797762486.9678175,
+ "last_delivery_at": 1797762486.9678175,
  "last_quiet_warning_at": 1797742303.6304479
 }
